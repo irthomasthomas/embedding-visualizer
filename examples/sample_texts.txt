@@ -1,0 +1,5 @@
+Machine learning is a subset of artificial intelligence
+Python is a popular programming language for data science
+Natural language processing deals with human language
+Deep learning uses neural networks with many layers
+Data visualization helps understand complex datasets
